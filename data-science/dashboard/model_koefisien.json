@@ -1,0 +1,8 @@
+{
+  "intercept": -2.3858234662746582,
+  "koef_pasien_baru": 0.9234688859545973,
+  "koef_lead_time_std": 0.2215289334194092,
+  "koef_lead_lebih_7_hari": 0.18098010479082177,
+  "lead_time_mean": 5.564130434782609,
+  "lead_time_scale": 5.896776597757145
+}

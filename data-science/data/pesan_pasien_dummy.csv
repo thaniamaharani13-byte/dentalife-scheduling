@@ -1,0 +1,601 @@
+id_pesan,teks,intent,nama_pasien,tanggal_ekspresi,tanggal_lama_ekspresi,jam_ekspresi,keperluan_ekspresi,keperluan_kanonik,dokter_ekspresi,id_dokter,split
+M0001,"permisi, mau tanya, selasa ada jadwal kosong buat tambal gigi anak?",tanya_ketersediaan,,selasa,,,tambal gigi anak,Tambal gigi anak,,,train
+M0002,"hai min, slot tgl 19 sekitar jam 19 masih available ga? terima kasih kak",tanya_ketersediaan,,tgl 19,,sekitar jam 19,,,,,train
+M0003,lokasi klinik di mana ya? ya,tanya_info,,,,,,,,,train
+M0004,"pagi dok, estimasi lama tambal gigi anak berapa menit?",tanya_info,,,,,tambal gigi anak,Tambal gigi anak,,,train
+M0005,"hai min, saya mau periksa, ada gigi berlubang. bisa rabu depan pukul 13.00?",buat_janji,,rabu depan,,pukul 13.00,,,,,train
+M0006,"halo kak, lokasi klinik di mana ya? makasih",tanya_info,,,,,,,,,train
+M0007,assalamualaikum min thanks,lainnya,,,,,,,,,train
+M0008,"permisi, klinik buka hari minggu ga?",tanya_info,,,,,,,,,train
+M0009,"selamat pagi, jam berapa aja yang kosong jumat ini buat cabut gigi? ya",tanya_ketersediaan,,jumat ini,,,cabut gigi,Pencabutan gigi,,,train
+M0010,"selamat pagi, tanggal 25 nov masih bisa psa ga kak?",tanya_ketersediaan,,tanggal 25 nov,,,psa,Perawatan saluran akar,,,train
+M0011,"halo kak, bisa bayar pakai QRIS?",tanya_info,,,,,,,,,train
+M0012,"halo kak, mau cancel janji aplikasi fluoride jumat ini pukul 15.00",batal_janji,,jumat ini,,pukul 15.00,aplikasi fluoride,Aplikasi fluoride,,,train
+M0013,"permisi, permisi, saya anisa nugroho, mau daftar konsul jumat terima kasih kak",buat_janji,anisa nugroho,jumat,,,konsul,Konsultasi,,,train
+M0014,"selamat pagi, kak saya batalin janji tgl 2 ya, ada urusan mendadak",batal_janji,,tgl 2,,,,,,,train
+M0015,"hai min, lokasi klinik di mana ya?",tanya_info,,,,,,,,,train
+M0016,"halo kak, tolong dijadwalkan konsultasi untuk jumat depan jam 18 ya mohon info ya",buat_janji,,jumat depan,,jam 18,konsultasi,Konsultasi,,,train
+M0017,"hai min, halo kak, mau booking olesin fluor rabu depan jam 10 bisa ga? mohon info ya",buat_janji,,rabu depan,,jam 10,olesin fluor,Aplikasi fluoride,,,train
+M0018,"selamat pagi, ka saya batalin janji senin depan ya, ada urusan mendadak ya",batal_janji,,senin depan,,,,,,,train
+M0019,"pagi dok, jam berapa aja yang kosong sabtu buat lepas behel? makasih",tanya_ketersediaan,,sabtu,,,lepas behel,Pelepasan behel,,,train
+M0020,"pagi dok, mau buat janji periksa gigi atas nama umar rahmawati hari ini ya terima kasih kak",buat_janji,umar rahmawati,hari ini,,,periksa gigi,Konsultasi,,,train
+M0021,mau buat janji lepas behel atas nama Yuni Utami selasa ya,buat_janji,Yuni Utami,selasa,,,lepas behel,Pelepasan behel,,,train
+M0022,"permisi, kak mau bikin janji sama dr 4 tgl 27 jam 4 sore untuk periksa gigi terima kasih kak",buat_janji,,tgl 27,,jam 4 sore,periksa gigi,Konsultasi,dr 4,D4,train
+M0023,"saya Aisyah Syahputra ga jadi ke klinik tgl 24 jam 18, mohon dibatalkan terima kasih kak",batal_janji,Aisyah Syahputra,tgl 24,,jam 18,,,,,train
+M0024,"pagi dok, cek jadwal dr 2 hari ini dong kak",tanya_ketersediaan,,hari ini,,,,,dr 2,D2,train
+M0025,bisa pakai BPJS ga? terima kasih kak,tanya_info,,,,,,,,,train
+M0026,"selamat pagi, a.n Lestari Kusuma mau bersihin karang gigi tgl 9 jam 19 ya kak makasih",buat_janji,Lestari Kusuma,tgl 9,,jam 19,bersihin karang gigi,Scaling,,,train
+M0027,"permisi, saya Ahmad Susanto, mau daftar tambal gigi berlubang senin",buat_janji,Ahmad Susanto,senin,,,tambal gigi berlubang,Tambal gigi,,,train
+M0028,"halo kak, ada parkir mobil ga? ya",tanya_info,,,,,,,,,train
+M0029,oke admin makasih ya,lainnya,,,,,,,,,train
+M0030,kak mau bikin janji sama dr 2 9 september jam 7 sore untuk kontrol kawat gigi makasih,buat_janji,,9 september,,jam 7 sore,kontrol kawat gigi,Kontrol behel,dr 2,D2,train
+M0031,"hai min, booking operasi gigi bungsu dong ka hari ini terima kasih ka",buat_janji,,hari ini,,,operasi gigi bungsu,Odontektomi,,,train
+M0032,"pagi dok, senin depan sore masih ada slot kosong?",tanya_ketersediaan,,senin depan,,sore,,,,,train
+M0033,selamat pagi kak makasih ya,lainnya,,,,,,,,,train
+M0034,"hai min, mau tanya, tgl 27 ada jadwal kosong buat buka behel?",tanya_ketersediaan,,tgl 27,,,buka behel,Pelepasan behel,,,train
+M0035,"selamat pagi, booking cabut gigi geraham dong kak senin depan terima kasih kak",buat_janji,,senin depan,,,cabut gigi geraham,Pencabutan gigi,,,train
+M0036,oke min sip,lainnya,,,,,,,,,train
+M0037,"pagi dok, a.n Dian Pratama mau batal janji rabu depan, maaf ya terima kasih kak",batal_janji,Dian Pratama,rabu depan,,,,,,,train
+M0038,min jadwal saya selasa bisa dimundurin ke tgl 17 jam 12 siang?,ubah_jadwal,,tgl 17,selasa,jam 12 siang,,,,,train
+M0039,kak buka sampai jam berapa? terima kasih kak,tanya_info,,,,,,,,,train
+M0040,"saya Dian Santoso ga jadi ke klinik lusa jam 10.30, mohon dibatalkan ya",batal_janji,Dian Santoso,lusa,,jam 10.30,,,,,train
+M0041,"selamat pagi, min jadwal saya selasa bisa dimundurin ke sabtu depan jam 12?",ubah_jadwal,,sabtu depan,selasa,jam 12,,,,,train
+M0042,"hai min, kak mau bikin janji sama dokter 3 kamis depan sekitar jam 11 untuk perawatan saluran akar terima kasih kak",buat_janji,,kamis depan,,sekitar jam 11,perawatan saluran akar,Perawatan saluran akar,dokter 3,D3,train
+M0043,"halo kak, saya mau majuin janji selasa jadi lusa jam 13.30 mohon info ya",ubah_jadwal,,lusa,selasa,jam 13.30,,,,,train
+M0044,"halo kak, kak mau bikin janji sama dokter gigi anak tgl 6 jam 18.30 untuk aplikasi fluoride makasih",buat_janji,,tgl 6,,jam 18.30,aplikasi fluoride,Aplikasi fluoride,dokter gigi anak,D5,train
+M0045,"mau tanya, 18 september ada jadwal kosong buat bleaching?",tanya_ketersediaan,,18 september,,,bleaching,Bleaching,,,train
+M0046,"permisi, saya mau periksa, ada gigi berlubang. bsa 3 oktober jam 11? ya",buat_janji,,3 oktober,,jam 11,,,,,train
+M0047,"selamat pagi, a.n Agus Lestari, janji bleaching gigi 29 november mau dipindah ke tgl 9 mohon info ya",ubah_jadwal,Agus Lestari,tgl 9,29 november,,bleaching gigi,Bleaching,,,train
+M0048,"kak saya batalin janji minggu depan ya, ada urusan mendadak mohon info ya",batal_janji,,minggu depan,,,,,,,train
+M0049,"pagi dok, slot tanggal 4 des jam 14 masih available ga? terima kasih kak",tanya_ketersediaan,,tanggal 4 des,,jam 14,,,,,train
+M0050,"halo ka, tolong dijadwalkan periksa gigi untuk rabu ini pukul 17.00 ya ya",buat_janji,,rabu ini,,pukul 17.00,periksa gigi,Konsultasi,,,train
+M0051,tolong dijadwalkan operasi gigi bungsu untuk tanggal 12 nov pagi ya mohon info ya,buat_janji,,tanggal 12 nov,,pagi,operasi gigi bungsu,Odontektomi,,,train
+M0052,estimasi lama tambal gigi berapa menit? terima kasih kak,tanya_info,,,,,tambal gigi,Tambal gigi,,,train
+M0053,"min, bsa daftar rawat saluran akar pukul 19.00 tgl 27?",buat_janji,,tgl 27,,pukul 19.00,rawat saluran akar,Perawatan saluran akar,,,train
+M0054,"permisi, booking psa dong kak selasa mohon info ya",buat_janji,,selasa,,,psa,Perawatan saluran akar,,,train
+M0055,"permisi, a.n hendra anggraini, janji nambal gigi anak saya selasa mau dipindah ke jumat ini",ubah_jadwal,hendra anggraini,jumat ini,selasa,,nambal gigi anak saya,Tambal gigi anak,,,train
+M0056,"halo kak, permisi, saya nanda lestari, mau daftar tambal gigi anak tanggal 13 nov",buat_janji,nanda lestari,tanggal 13 nov,,,tambal gigi anak,Tambal gigi anak,,,train
+M0057,"permisi, a.n Rafi Hidayat mau scaling jumat ini jam 15 ya kak",buat_janji,Rafi Hidayat,jumat ini,,jam 15,scaling,Scaling,,,train
+M0058,saya mau majuin janji jumat ini jadi rabu depan pukul 12.00,ubah_jadwal,,rabu depan,jumat ini,pukul 12.00,,,,,train
+M0059,"halo kak, a.n Ahmad Kurniawan mau batal janji lusa, maaf ya terima kasih kak",batal_janji,Ahmad Kurniawan,lusa,,,,,,,train
+M0060,"halo kak, mau cancel janji cabut gigi tgl 24 sekitar jam 10 ya",batal_janji,,tgl 24,,sekitar jam 10,cabut gigi,Pencabutan gigi,,,train
+M0061,"halo kak, kak mau bikin janji sama dr 3 besok jam 16 untuk rawat saluran akar ya",buat_janji,,besok,,jam 16,rawat saluran akar,Perawatan saluran akar,dr 3,D3,train
+M0062,"halo kak, permisi, saya fajar syahputra, mau reschedule janji minggu depan ke senin depan",ubah_jadwal,fajar syahputra,senin depan,minggu depan,,,,,,train
+M0063,"hai min, mau janji ketemu dr 5 rabu depan pukul 13.00",buat_janji,,rabu depan,,pukul 13.00,,,dr 5,D5,train
+M0064,"permisi, berapa biaya cek gigi? mohon info ya",tanya_info,,,,,cek gigi,Konsultasi,,,train
+M0065,"kak saya batalin janji sabtu ya, ada urusan mendadak",batal_janji,,sabtu,,,,,,,train
+M0066,"pagi dok, apakah ada dokter gigi anak? mohon info ya",tanya_info,,,,,,,,,train
+M0067,"mau booking dr 2 tanggal 17 sep jam 18.45, buat pasang behel",buat_janji,,tanggal 17 sep,,jam 18.45,pasang behel,Pemasangan behel,dr 2,D2,train
+M0068,oke sip,lainnya,,,,,,,,,train
+M0069,"halo kak, jam berapa aja yang kosong minggu depan buat pasang behel? makasih",tanya_ketersediaan,,minggu depan,,,pasang behel,Pemasangan behel,,,train
+M0070,"pagi dok, mau booking dr 2 sabtu depan siang, buat buka behel mohon info ya",buat_janji,,sabtu depan,,siang,buka behel,Pelepasan behel,dr 2,D2,train
+M0071,"pagi dok, dr 4 ada jadwal kosong minggu depan ga?",tanya_ketersediaan,,minggu depan,,,,,dr 4,D4,train
+M0072,"hai min, permisi, saya kevin ramadhan, mau reschedule janji sabtu ini ke tgl 15",ubah_jadwal,kevin ramadhan,tgl 15,sabtu ini,,,,,,train
+M0073,slot sabtu depan jam 11 siang masih available ga? makasih,tanya_ketersediaan,,sabtu depan,,jam 11 siang,,,,,train
+M0074,"a.n Umar Firmansyah mau batal janji sabtu depan, maaf ya",batal_janji,Umar Firmansyah,sabtu depan,,,,,,,train
+M0075,"mohon dibatalkan jadwal jam 12.15 jumat, anak saya demam terima kasih kak",batal_janji,,jumat,,jam 12.15,,,,,train
+M0076,"selamat pagi, a.n aisyah firmansyah mau lepas behel selasa ini jam 13 ya kak makasih",buat_janji,aisyah firmansyah,selasa ini,,jam 13,lepas behel,Pelepasan behel,,,train
+M0077,"permisi, permisi, saya sinta permata, mau daftar konsul kamis ini mohon info ya",buat_janji,sinta permata,kamis ini,,,konsul,Konsultasi,,,train
+M0078,"pagi dok, jumat depan masih bisa cek gigi ga kak?",tanya_ketersediaan,,jumat depan,,,cek gigi,Konsultasi,,,train
+M0079,"halo kak, a.n dewi wibowo, janji tambal gigi selasa mau dipindah ke kamis makasih",ubah_jadwal,dewi wibowo,kamis,selasa,,tambal gigi,Tambal gigi,,,train
+M0080,hai min terima kasih,lainnya,,,,,,,,,train
+M0081,ok min,lainnya,,,,,,,,,train
+M0082,siap dok tq,lainnya,,,,,,,,,train
+M0083,"permisi, permisi, saya sari kurniawan, mau daftar pencabutan gigi lusa terima kasih kak",buat_janji,sari kurniawan,lusa,,,pencabutan gigi,Pencabutan gigi,,,train
+M0084,ada parkir mobil ga? mohon info ya,tanya_info,,,,,,,,,train
+M0085,slot kamis ini jam 5 sore masih available ga? terima kasih kak,tanya_ketersediaan,,kamis ini,,jam 5 sore,,,,,train
+M0086,"halo ka, mau tanya, minggu depan ada jadwal kosong buat scaling gigi?",tanya_ketersediaan,,minggu depan,,,scaling gigi,Scaling,,,train
+M0087,15 september sekitar jam 9 masih ada slot kosong?,tanya_ketersediaan,,15 september,,sekitar jam 9,,,,,train
+M0088,"pagi dok, kalau mau cabut gigi perlu bawa apa aja?",tanya_info,,,,,cabut gigi,Pencabutan gigi,,,train
+M0089,"selamat pagi, mohon dibatalkan jadwal pagi jumat, anak saya demam mohon info ya",batal_janji,,jumat,,pagi,,,,,train
+M0090,"min, bisa daftar pasang behel pagi senin ini?",buat_janji,,senin ini,,pagi,pasang behel,Pemasangan behel,,,train
+M0091,"saya Sari Firmansyah gak jadi ke klinik kamis sekitar jam 14, mohon dibatalkan",batal_janji,Sari Firmansyah,kamis,,sekitar jam 14,,,,,train
+M0092,"hai min, permisi, saya Maya Hakim, mau reschedule janji 11 desember ke selasa ini",ubah_jadwal,Maya Hakim,selasa ini,11 desember,,,,,,train
+M0093,halo dok nanti saya kabari lagi,lainnya,,,,,,,,,train
+M0094,ok admin makasih ya,lainnya,,,,,,,,,train
+M0095,"selamat pagi, minta alamat lengkapnya dong terima kasih kak",tanya_info,,,,,,,,,train
+M0096,"hai min, senin ini siang masih ada slot kosong? ya",tanya_ketersediaan,,senin ini,,siang,,,,,train
+M0097,"saya mau periksa, ada gigi berlubang. bisa tgl 22 sore?",buat_janji,,tgl 22,,sore,,,,,train
+M0098,"selamat pagi, kalau mau aplikasi fluoride perlu bawa apa aja? mohon info ya",tanya_info,,,,,aplikasi fluoride,Aplikasi fluoride,,,train
+M0099,"hai min, saya mau periksa, ada gigi berlubang. bsa hari ini pukul 17.00? terima kasih kak",buat_janji,,hari ini,,pukul 17.00,,,,,train
+M0100,"pagi dok, mau tanya, jumat ada jadwal kosong buat cek gigi? makasih",tanya_ketersediaan,,jumat,,,cek gigi,Konsultasi,,,train
+M0101,"selamat pagi, reschedule olesin fluor dari selasa ini ke tgl 28 bisa kak?",ubah_jadwal,,tgl 28,selasa ini,,olesin fluor,Aplikasi fluoride,,,train
+M0102,"hai min, kak mau bikin janji sama dr 5 sabtu ini jam 10 pagi untuk fluoride terima kasih kak",buat_janji,,sabtu ini,,jam 10 pagi,fluoride,Aplikasi fluoride,dr 5,D5,train
+M0103,klinik buka hari minggu ga? ya,tanya_info,,,,,,,,,train
+M0104,"pagi dok, mau tanya, kamis depan ada jadwal kosong buat cek gigi anak?",tanya_ketersediaan,,kamis depan,,,cek gigi anak,Pemeriksaan gigi anak,,,train
+M0105,"hai min, booking cabut gigi bungsu dong ka hari ini makasih",buat_janji,,hari ini,,,cabut gigi bungsu,Odontektomi,,,train
+M0106,"mohon dibatalkan jadwal jam 15 sabtu ini, anak saya demam makasih",batal_janji,,sabtu ini,,jam 15,,,,,train
+M0107,"permisi, bisa bayar pakai qris? ya",tanya_info,,,,,,,,,train
+M0108,"permisi, drg 1 ada jadwal kosong jumat ga?",tanya_ketersediaan,,jumat,,,,,drg 1,D1,train
+M0109,"permisi, saya sari pratama, mau reschedule janji selasa depan ke jumat",ubah_jadwal,sari pratama,jumat,selasa depan,,,,,,train
+M0110,"pagi dok, bisa geser jadwal dr 2 tgl 5 ke tgl 27 ga?",ubah_jadwal,,tgl 27,tgl 5,,,,dr 2,D2,train
+M0111,"hai min, halo kak, mau booking konsultasi kamis depan pukul 19.00 bisa ga?",buat_janji,,kamis depan,,pukul 19.00,konsultasi,Konsultasi,,,train
+M0112,"saya mau periksa, ada gigi berlubang. bisa kamis depan jam 16? mohon info ya",buat_janji,,kamis depan,,jam 16,,,,,train
+M0113,"permisi, saya Putra Febrianti, mau daftar periksa gigi tanggal 2 nov",buat_janji,Putra Febrianti,tanggal 2 nov,,,periksa gigi,Konsultasi,,,train
+M0114,oke ka,lainnya,,,,,,,,,train
+M0115,"halo kak, boleh minta jadwal olesin fluor tgl 4? saya Adi Syahputra",buat_janji,Adi Syahputra,tgl 4,,,olesin fluor,Aplikasi fluoride,,,train
+M0116,"maaf kak, gabisa dateng rabu, batalin aja dulu makasih",batal_janji,,rabu,,,,,,,train
+M0117,"pagi dok, boleh minta jadwal bersihin karang gigi kamis? saya Fitri Firmansyah",buat_janji,Fitri Firmansyah,kamis,,,bersihin karang gigi,Scaling,,,train
+M0118,"pagi dok, min, bisa daftar pembersihan karang gigi jam 3 sore jumat? ya",buat_janji,,jumat,,jam 3 sore,pembersihan karang gigi,Scaling,,,train
+M0119,"selamat pagi, saya eka hidayat ga jadi ke klinik besok jam 12, mohon dibatalkan",batal_janji,eka hidayat,besok,,jam 12,,,,,train
+M0120,"halo kak, kalau mau scaling gigi perlu bawa apa aja?",tanya_info,,,,,scaling gigi,Scaling,,,train
+M0121,min dr 3 praktek besok ga?,tanya_ketersediaan,,besok,,,,,dr 3,D3,train
+M0122,selamat pagi dok makasih ya,lainnya,,,,,,,,,train
+M0123,"halo kak, estimasi lama pemutihan gigi berapa menit? terima kasih kak",tanya_info,,,,,pemutihan gigi,Bleaching,,,train
+M0124,"kak, janji tgl 15 ganti ke drg 1 aja bisa? terima kasih kak",ubah_jadwal,,,tgl 15,,,,drg 1,D1,train
+M0125,selamat siang kak,lainnya,,,,,,,,,train
+M0126,"permisi, cancel pemutihan gigi rabu ini ya mohon info ya",batal_janji,,rabu ini,,,pemutihan gigi,Bleaching,,,train
+M0127,"pagi dok, mohon dibatalkan jadwal jam 19 lusa, anak saya demam mohon info ya",batal_janji,,lusa,,jam 19,,,,,train
+M0128,"halo kak, konsul sakit ga ya kak?",tanya_info,,,,,konsul,Konsultasi,,,train
+M0129,"permisi, saya adi maulana, mau daftar aplikasi fluoride hari ini",buat_janji,adi maulana,hari ini,,,aplikasi fluoride,Aplikasi fluoride,,,train
+M0130,"permisi, slot selasa depan pukul 10.00 masih available ga? terima kasih kak",tanya_ketersediaan,,selasa depan,,pukul 10.00,,,,,train
+M0131,"pagi dok, slot senin depan jam 1 siang masih available ga?",tanya_ketersediaan,,senin depan,,jam 1 siang,,,,,train
+M0132,cek jadwal dokter 5 lusa dong kak ya,tanya_ketersediaan,,lusa,,,,,dokter 5,D5,train
+M0133,"kak, janji minggu depan ganti ke dr 3 aja bisa? terima kasih kak",ubah_jadwal,,,minggu depan,,,,dr 3,D3,train
+M0134,baik terima kasih,lainnya,,,,,,,,,train
+M0135,"halo kak, bisa pakai BPJS ga? ya",tanya_info,,,,,,,,,train
+M0136,"hai min, boleh minta jadwal nambal gigi anak saya senin depan? saya Intan Nugroho ya",buat_janji,Intan Nugroho,senin depan,,,nambal gigi anak saya,Tambal gigi anak,,,train
+M0137,assalamualaikum min nanti saya kabari lagi,lainnya,,,,,,,,,train
+M0138,noted dok thanks,lainnya,,,,,,,,,train
+M0139,"permisi, cancel pasang kawat gigi tgl 26 ya",batal_janji,,tgl 26,,,pasang kawat gigi,Pemasangan behel,,,train
+M0140,"hai min, ka mau ganti jadwal psa yang kamis jadi tgl 8 jam 9.45 bisa? ya",ubah_jadwal,,tgl 8,kamis,jam 9.45,psa,Perawatan saluran akar,,,train
+M0141,"permisi, mau tanya, besok ada jadwal kosong buat konsultasi? makasih",tanya_ketersediaan,,besok,,,konsultasi,Konsultasi,,,train
+M0142,"pagi dok, bisa bayar pakai QRIS?",tanya_info,,,,,,,,,train
+M0143,"hai min, mau janji ketemu dokter gigi anak tgl 10 sore ya",buat_janji,,tgl 10,,sore,,,dokter gigi anak,D5,train
+M0144,"pagi dok, tolong dijadwalkan pembersihan karang gigi untuk kamis jam 14 ya ya",buat_janji,,kamis,,jam 14,pembersihan karang gigi,Scaling,,,train
+M0145,"hai min, cek jadwal dokter ortho sabtu dong kak makasih",tanya_ketersediaan,,sabtu,,,,,dokter ortho,D2,train
+M0146,"permisi, reschedule fluoride dari kamis ini ke sabtu depan bisa kak? mohon info ya",ubah_jadwal,,sabtu depan,kamis ini,,fluoride,Aplikasi fluoride,,,train
+M0147,mau buat janji tambal gigi anak atas nama hana sulistyo besok ya terima kasih kak,buat_janji,hana sulistyo,besok,,,tambal gigi anak,Tambal gigi anak,,,train
+M0148,"permisi, klinik buka hari minggu ga? terima kasih kak",tanya_info,,,,,,,,,train
+M0149,ok admin,lainnya,,,,,,,,,train
+M0150,kak mau ganti jadwal olesin fluor yang hari ini jadi hari ini jam 18.15 bisa? makasih,ubah_jadwal,,hari ini,hari ini,jam 18.15,olesin fluor,Aplikasi fluoride,,,train
+M0151,cek jadwal dokter 2 rabu depan dong kak,tanya_ketersediaan,,rabu depan,,,,,dokter 2,D2,train
+M0152,"selamat pagi, minta alamat lengkapnya dong makasih",tanya_info,,,,,,,,,train
+M0153,reschedule periksa gigi anak dari minggu depan ke 1 november bisa kak?,ubah_jadwal,,1 november,minggu depan,,periksa gigi anak,Pemeriksaan gigi anak,,,train
+M0154,"selamat pagi, permisi, saya bagas santoso, mau reschedule janji tgl 24 ke 24 september makasih",ubah_jadwal,bagas santoso,24 september,tgl 24,,,,,,train
+M0155,"pagi dok, mau booking drg 1 tgl 16 jam 2 siang, buat nambal gigi makasih",buat_janji,,tgl 16,,jam 2 siang,nambal gigi,Tambal gigi,drg 1,D1,train
+M0156,siap min sip,lainnya,,,,,,,,,train
+M0157,"pagi dok, mau tanya, rabu ada jadwal kosong buat bleaching gigi? terima kasih ka",tanya_ketersediaan,,rabu,,,bleaching gigi,Bleaching,,,train
+M0158,ada parkir mobil ga?,tanya_info,,,,,,,,,train
+M0159,"halo kak, mau booking periksa gigi rabu ini jam 12 bsa ga? ya",buat_janji,,rabu ini,,jam 12,periksa gigi,Konsultasi,,,train
+M0160,"kak, janji hari ini ganti ke dokter 1 aja bisa?",ubah_jadwal,,,hari ini,,,,dokter 1,D1,train
+M0161,noted min,lainnya,,,,,,,,,train
+M0162,"pagi dok, saya mau majuin janji besok jadi tgl 12 jam 17.45",ubah_jadwal,,tgl 12,besok,jam 17.45,,,,,train
+M0163,"permisi, bisa pakai bpjs ga?",tanya_info,,,,,,,,,train
+M0164,assalamualaikum admin thanks,lainnya,,,,,,,,,train
+M0165,"kak saya batalin janji kamis ya, ada urusan mendadak terima kasih kak",batal_janji,,kamis,,,,,,,train
+M0166,"selamat pagi, permisi, saya tiara hidayat, mau daftar kontrol kawat gigi sabtu ya",buat_janji,tiara hidayat,sabtu,,,kontrol kawat gigi,Kontrol behel,,,train
+M0167,mau ubah jam janji jumat ini jadi sore ya ka,ubah_jadwal,,,jumat ini,sore,,,,,train
+M0168,noted thanks,lainnya,,,,,,,,,train
+M0169,jam berapa aja yang kosong kamis ini buat aktivasi behel? terima kasih ka,tanya_ketersediaan,,kamis ini,,,aktivasi behel,Kontrol behel,,,train
+M0170,bisa geser jadwal dokter 3 tanggal 5 des ke selasa depan ga? makasih,ubah_jadwal,,selasa depan,tanggal 5 des,,,,dokter 3,D3,train
+M0171,"permisi, saya Wulan Pratama, mau reschedule janji kamis depan ke selasa terima kasih ka",ubah_jadwal,Wulan Pratama,selasa,kamis depan,,,,,,train
+M0172,booking lepas behel dong kak tgl 5,buat_janji,,tgl 5,,,lepas behel,Pelepasan behel,,,train
+M0173,"halo kak, kak mau bikin janji sama dokter 2 tgl 1 siang untuk buka behel mohon info ya",buat_janji,,tgl 1,,siang,buka behel,Pelepasan behel,dokter 2,D2,train
+M0174,boleh minta jadwal tambal gigi anak rabu? saya Intan Febrianti,buat_janji,Intan Febrianti,rabu,,,tambal gigi anak,Tambal gigi anak,,,train
+M0175,"selamat pagi, lusa masih bisa fluoride ga kak? mohon info ya",tanya_ketersediaan,,lusa,,,fluoride,Aplikasi fluoride,,,train
+M0176,"hai min, bisa geser jadwal dr 3 kamis depan ke kamis ga?",ubah_jadwal,,kamis,kamis depan,,,,dr 3,D3,train
+M0177,"hai min, mohon dibatalkan jadwal pukul 9.00 kamis ini, anak saya demam",batal_janji,,kamis ini,,pukul 9.00,,,,,train
+M0178,"halo kak, ada parkir mobil ga? mohon info ya",tanya_info,,,,,,,,,train
+M0179,"saya Rafi Utami ga jadi ke klinik kamis sekitar jam 18, mohon dibatalkan",batal_janji,Rafi Utami,kamis,,sekitar jam 18,,,,,train
+M0180,hai dok terima kasih,lainnya,,,,,,,,,train
+M0181,"maaf kak, gabisa dateng jumat, batalin aja dulu mohon info ya",batal_janji,,jumat,,,,,,,train
+M0182,"saya mau periksa, ada gigi berlubang. bisa tgl 2 sore?",buat_janji,,tgl 2,,sore,,,,,train
+M0183,min dokter 2 praktek kamis ini ga?,tanya_ketersediaan,,kamis ini,,,,,dokter 2,D2,train
+M0184,dr 2 ada jadwal kosong 20 oktober ga? ya,tanya_ketersediaan,,20 oktober,,,,,dr 2,D2,train
+M0185,bisa geser jadwal dokter 5 jumat ke 23 november ga? ya,ubah_jadwal,,23 november,jumat,,,,dokter 5,D5,train
+M0186,"permisi, reschedule pembersihan karang gigi dari jumat depan ke jumat bisa kak? makasih",ubah_jadwal,,jumat,jumat depan,,pembersihan karang gigi,Scaling,,,train
+M0187,apakah ada dokter gigi anak? mohon info ya,tanya_info,,,,,,,,,train
+M0188,"selamat pagi, min jadwal saya jumat ini bsa dimundurin ke senin pukul 10.00?",ubah_jadwal,,senin,jumat ini,pukul 10.00,,,,,train
+M0189,"hai min, mau janji ketemu dr 2 kamis jam 11 siang makasih",buat_janji,,kamis,,jam 11 siang,,,dr 2,D2,train
+M0190,a.n bella febrianti mau cabut gigi geraham tgl 18 jam 11 ya kak,buat_janji,bella febrianti,tgl 18,,jam 11,cabut gigi geraham,Pencabutan gigi,,,train
+M0191,"pagi dok, booking scaling gigi dong kak besok",buat_janji,,besok,,,scaling gigi,Scaling,,,train
+M0192,kak buka sampai jam berapa?,tanya_info,,,,,,,,,train
+M0193,"a.n Dewi Sulistyo mau batal janji rabu, maaf ya terima kasih ka",batal_janji,Dewi Sulistyo,rabu,,,,,,,train
+M0194,"hai min, mau buat janji aktivasi behel atas nama Sari Purnama rabu ya",buat_janji,Sari Purnama,rabu,,,aktivasi behel,Kontrol behel,,,train
+M0195,"halo ka, ka mau bikin janji sama dokter 3 besok jam 13 untuk bleaching",buat_janji,,besok,,jam 13,bleaching,Bleaching,dokter 3,D3,train
+M0196,"permisi, bisa geser jadwal dr 5 tanggal 10 nov ke sabtu ga?",ubah_jadwal,,sabtu,tanggal 10 nov,,,,dr 5,D5,train
+M0197,"selamat pagi, tolong dijadwalkan fluoride untuk tgl 20 sekitar jam 13 ya",buat_janji,,tgl 20,,sekitar jam 13,fluoride,Aplikasi fluoride,,,train
+M0198,"halo kak, saya mau periksa, ada gigi berlubang. bisa senin sore?",buat_janji,,senin,,sore,,,,,train
+M0199,minta alamat lengkapnya dong terima kasih kak,tanya_info,,,,,,,,,train
+M0200,"halo kak, kak mau bikin janji sama dr 1 jumat depan siang untuk bersihin karang gigi terima kasih kak",buat_janji,,jumat depan,,siang,bersihin karang gigi,Scaling,dr 1,D1,train
+M0201,"selamat pagi, jam berapa aja yang kosong 12 november buat pasang behel?",tanya_ketersediaan,,12 november,,,pasang behel,Pemasangan behel,,,train
+M0202,"selamat pagi, mau tanya, jumat depan ada jadwal kosong buat cabut gigi bungsu? terima kasih kak",tanya_ketersediaan,,jumat depan,,,cabut gigi bungsu,Odontektomi,,,train
+M0203,"halo ka, saya mau periksa, ada gigi berlubang. bsa rabu jam 10.30? terima kasih ka",buat_janji,,rabu,,jam 10.30,,,,,train
+M0204,"hai min, permisi, saya bagas purnama, mau daftar scaling minggu depan terima kasih kak",buat_janji,bagas purnama,minggu depan,,,scaling,Scaling,,,train
+M0205,"halo kak, jam berapa aja yang kosong senin buat odontektomi? makasih",tanya_ketersediaan,,senin,,,odontektomi,Odontektomi,,,train
+M0206,siap admin nanti saya kabari lagi,lainnya,,,,,,,,,train
+M0207,"hai min, berapa biaya operasi gigi bungsu?",tanya_info,,,,,operasi gigi bungsu,Odontektomi,,,train
+M0208,"a.n Indah Cahyono, janji scaling gigi rabu mau dipindah ke 26 november",ubah_jadwal,Indah Cahyono,26 november,rabu,,scaling gigi,Scaling,,,train
+M0209,mau ubah jam janji senin jadi jam 10.30 ya kak makasih,ubah_jadwal,,,senin,jam 10.30,,,,,train
+M0210,"halo ka, booking scaling dong ka tanggal 14 sep",buat_janji,,tanggal 14 sep,,,scaling,Scaling,,,train
+M0211,"pagi dok, cancel tambal gigi berlubang selasa ya",batal_janji,,selasa,,,tambal gigi berlubang,Tambal gigi,,,train
+M0212,"halo kak, min tolong batalkan jadwal dokter gigi anak jumat depan, saya lagi sakit",batal_janji,,jumat depan,,,,,dokter gigi anak,D5,train
+M0213,assalamualaikum dok tq,lainnya,,,,,,,,,train
+M0214,"pagi dok, permisi, saya Putri Lestari, mau daftar perawatan saluran akar minggu depan",buat_janji,Putri Lestari,minggu depan,,,perawatan saluran akar,Perawatan saluran akar,,,train
+M0215,"pagi dok, maaf kak, gabisa dateng senin depan, batalin aja dulu mohon info ya",batal_janji,,senin depan,,,,,,,train
+M0216,"selamat pagi, mau janji ketemu drg 1 minggu depan pukul 17.00",buat_janji,,minggu depan,,pukul 17.00,,,drg 1,D1,train
+M0217,"permisi, minta alamat lengkapnya dong mohon info ya",tanya_info,,,,,,,,,train
+M0218,bisa geser jadwal dr 3 rabu ke hari ini ga? makasih,ubah_jadwal,,hari ini,rabu,,,,dr 3,D3,train
+M0219,"min, bsa daftar nambal gigi jam 2 siang jumat depan?",buat_janji,,jumat depan,,jam 2 siang,nambal gigi,Tambal gigi,,,train
+M0220,"mau booking dokter 1 senin sekitar jam 18, buat nambal gigi ya",buat_janji,,senin,,sekitar jam 18,nambal gigi,Tambal gigi,dokter 1,D1,train
+M0221,mau janji ketemu dokter 5 tanggal 12 des pukul 10.00,buat_janji,,tanggal 12 des,,pukul 10.00,,,dokter 5,D5,train
+M0222,"selamat pagi, kalau mau psa perlu bawa apa aja? ya",tanya_info,,,,,psa,Perawatan saluran akar,,,train
+M0223,"hai min, mau tanya, selasa ada jadwal kosong buat perawatan saluran akar? ya",tanya_ketersediaan,,selasa,,,perawatan saluran akar,Perawatan saluran akar,,,train
+M0224,jam berapa aja yang kosong jumat buat cabut gigi bungsu?,tanya_ketersediaan,,jumat,,,cabut gigi bungsu,Odontektomi,,,train
+M0225,"mau booking drg 1 hari ini pagi, buat bersihin karang gigi",buat_janji,,hari ini,,pagi,bersihin karang gigi,Scaling,drg 1,D1,train
+M0226,tambal gigi berlubang sakit ga ya ka? makasih,tanya_info,,,,,tambal gigi berlubang,Tambal gigi,,,train
+M0227,boleh minta jadwal kontrol kawat gigi selasa depan? saya Indah Febrianti ya,buat_janji,Indah Febrianti,selasa depan,,,kontrol kawat gigi,Kontrol behel,,,train
+M0228,lokasi klinik di mana ya?,tanya_info,,,,,,,,,train
+M0229,fluoride sakit ga ya kak?,tanya_info,,,,,fluoride,Aplikasi fluoride,,,train
+M0230,"permisi, min, bisa daftar konsul pukul 10.00 jumat ini? mohon info ya",buat_janji,,jumat ini,,pukul 10.00,konsul,Konsultasi,,,train
+M0231,booking periksa gigi dong ka kamis ini makasih,buat_janji,,kamis ini,,,periksa gigi,Konsultasi,,,train
+M0232,estimasi lama bleaching berapa menit? mohon info ya,tanya_info,,,,,bleaching,Bleaching,,,train
+M0233,"halo kak, min, bsa daftar operasi gigi bungsu sore minggu depan?",buat_janji,,minggu depan,,sore,operasi gigi bungsu,Odontektomi,,,train
+M0234,"selamat pagi, jumat depan masih bisa rawat saluran akar ga kak?",tanya_ketersediaan,,jumat depan,,,rawat saluran akar,Perawatan saluran akar,,,train
+M0235,"halo kak, scaling gigi sakit ga ya kak?",tanya_info,,,,,scaling gigi,Scaling,,,train
+M0236,rabu ini masih bisa nambal gigi anak saya ga kak?,tanya_ketersediaan,,rabu ini,,,nambal gigi anak saya,Tambal gigi anak,,,train
+M0237,"permisi, mau tanya, tgl 10 ada jadwal kosong buat periksa gigi anak?",tanya_ketersediaan,,tgl 10,,,periksa gigi anak,Pemeriksaan gigi anak,,,train
+M0238,"halo kak, a.n Citra Cahyono, janji scaling gigi tgl 20 mau dipindah ke minggu depan makasih",ubah_jadwal,Citra Cahyono,minggu depan,tgl 20,,scaling gigi,Scaling,,,train
+M0239,"pagi dok, kalau mau tambal gigi berlubang perlu bawa apa aja?",tanya_info,,,,,tambal gigi berlubang,Tambal gigi,,,train
+M0240,"selamat pagi, berapa biaya scaling gigi?",tanya_info,,,,,scaling gigi,Scaling,,,train
+M0241,"selamat pagi, a.n bima syahputra mau batal janji tgl 16, maaf ya ya",batal_janji,bima syahputra,tgl 16,,,,,,,train
+M0242,"pagi dok, besok jam 18 masih ada slot kosong? mohon info ya",tanya_ketersediaan,,besok,,jam 18,,,,,train
+M0243,jam berapa aja yang kosong selasa depan buat rawat saluran akar?,tanya_ketersediaan,,selasa depan,,,rawat saluran akar,Perawatan saluran akar,,,train
+M0244,"mau tanya, senin ada jadwal kosong buat cek gigi anak?",tanya_ketersediaan,,senin,,,cek gigi anak,Pemeriksaan gigi anak,,,train
+M0245,"halo kak, mau cancel janji bleaching gigi jumat jam 12 mohon info ya",batal_janji,,jumat,,jam 12,bleaching gigi,Bleaching,,,train
+M0246,"selamat pagi, kalau mau buka behel perlu bawa apa aja? makasih",tanya_info,,,,,buka behel,Pelepasan behel,,,train
+M0247,"selamat pagi, berapa biaya perawatan saluran akar? mohon info ya",tanya_info,,,,,perawatan saluran akar,Perawatan saluran akar,,,train
+M0248,booking cek gigi dong kak tanggal 8 sep,buat_janji,,tanggal 8 sep,,,cek gigi,Konsultasi,,,train
+M0249,"selamat pagi, saya bella kusuma ga jadi ke klinik sabtu sore, mohon dibatalkan ya",batal_janji,bella kusuma,sabtu,,sore,,,,,train
+M0250,"selamat pagi, min dokter gigi anak praktek sabtu depan ga? ya",tanya_ketersediaan,,sabtu depan,,,,,dokter gigi anak,D5,train
+M0251,"halo kak, selasa ini masih bisa operasi gigi bungsu ga kak? terima kasih kak",tanya_ketersediaan,,selasa ini,,,operasi gigi bungsu,Odontektomi,,,train
+M0252,min jadwal saya jumat bisa dimundurin ke lusa jam 4 sore?,ubah_jadwal,,lusa,jumat,jam 4 sore,,,,,train
+M0253,"halo kak, minggu depan jam 11.15 masih ada slot kosong? makasih",tanya_ketersediaan,,minggu depan,,jam 11.15,,,,,train
+M0254,mau ubah jam janji selasa jadi sekitar jam 15 ya kak makasih,ubah_jadwal,,,selasa,sekitar jam 15,,,,,train
+M0255,"selamat pagi, jam berapa aja yang kosong minggu depan buat kontrol behel? mohon info ya",tanya_ketersediaan,,minggu depan,,,kontrol behel,Kontrol behel,,,train
+M0256,boleh minta jadwal operasi gigi bungsu selasa? saya Indah Rahmawati mohon info ya,buat_janji,Indah Rahmawati,selasa,,,operasi gigi bungsu,Odontektomi,,,train
+M0257,"selamat pagi, klinik buka hari minggu ga? mohon info ya",tanya_info,,,,,,,,,train
+M0258,"halo ka, mau tanya, hari ini ada jadwal kosong buat buka behel? ya",tanya_ketersediaan,,hari ini,,,buka behel,Pelepasan behel,,,train
+M0259,"selamat pagi, mau tanya, besok ada jadwal kosong buat scaling gigi? terima kasih kak",tanya_ketersediaan,,besok,,,scaling gigi,Scaling,,,train
+M0260,"a.n Rani Santoso mau batal janji hari ini, maaf ya mohon info ya",batal_janji,Rani Santoso,hari ini,,,,,,,train
+M0261,"selamat pagi, min, bsa daftar buka behel jam 15 sabtu? terima kasih kak",buat_janji,,sabtu,,jam 15,buka behel,Pelepasan behel,,,train
+M0262,"halo kak, ada parkir mobil ga?",tanya_info,,,,,,,,,train
+M0263,"halo ka, mau booking cabut gigi geraham besok siang bisa ga? makasih",buat_janji,,besok,,siang,cabut gigi geraham,Pencabutan gigi,,,train
+M0264,noted admin tq,lainnya,,,,,,,,,train
+M0265,noted dok mantap,lainnya,,,,,,,,,train
+M0266,"mau booking dokter 1 senin jam 14, buat scaling gigi ya",buat_janji,,senin,,jam 14,scaling gigi,Scaling,dokter 1,D1,train
+M0267,ok dok,lainnya,,,,,,,,,train
+M0268,"permisi, min jadwal saya sabtu depan bisa dimundurin ke hari ini siang?",ubah_jadwal,,hari ini,sabtu depan,siang,,,,,train
+M0269,"pagi dok, min dokter 3 praktek sabtu depan ga? ya",tanya_ketersediaan,,sabtu depan,,,,,dokter 3,D3,train
+M0270,"pagi dok, mau cancel janji tambal gigi berlubang hari ini siang",batal_janji,,hari ini,,siang,tambal gigi berlubang,Tambal gigi,,,train
+M0271,booking perawatan saluran akar dong kak kamis depan makasih,buat_janji,,kamis depan,,,perawatan saluran akar,Perawatan saluran akar,,,train
+M0272,"selamat pagi, permisi, saya nanda kusuma, mau reschedule janji jumat ke kamis makasih",ubah_jadwal,nanda kusuma,kamis,jumat,,,,,,train
+M0273,"permisi, saya dimas hakim, mau reschedule janji kamis ke hari ini",ubah_jadwal,dimas hakim,hari ini,kamis,,,,,,train
+M0274,"pagi dok, a.n Tiara Sulistyo, janji periksa gigi hari ini mau dipindah ke kamis ini terima kasih ka",ubah_jadwal,Tiara Sulistyo,kamis ini,hari ini,,periksa gigi,Konsultasi,,,train
+M0275,selamat siang min thanks,lainnya,,,,,,,,,train
+M0276,"min tolong batalkan jadwal drg 1 5 desember, saya lagi sakit terima kasih ka",batal_janji,,5 desember,,,,,drg 1,D1,train
+M0277,oke dok,lainnya,,,,,,,,,train
+M0278,"permisi, permisi, saya Tiara Anggraini, mau daftar psa tgl 22 terima kasih kak",buat_janji,Tiara Anggraini,tgl 22,,,psa,Perawatan saluran akar,,,train
+M0279,cancel pembersihan karang gigi jumat ya makasih,batal_janji,,jumat,,,pembersihan karang gigi,Scaling,,,train
+M0280,"halo ka, jam berapa aja yang kosong hari ini buat fluoride? terima kasih ka",tanya_ketersediaan,,hari ini,,,fluoride,Aplikasi fluoride,,,train
+M0281,"selamat pagi, tgl 1 pagi masih ada slot kosong?",tanya_ketersediaan,,tgl 1,,pagi,,,,,train
+M0282,a.n Novi Wibowo mau tambal gigi berlubang minggu depan sekitar jam 11 ya kak mohon info ya,buat_janji,Novi Wibowo,minggu depan,,sekitar jam 11,tambal gigi berlubang,Tambal gigi,,,train
+M0283,"hai min, mau tanya, jumat ini ada jadwal kosong buat scaling?",tanya_ketersediaan,,jumat ini,,,scaling,Scaling,,,train
+M0284,"selamat pagi, mau ubah jam janji 14 september jadi jam 10 ya kak terima kasih kak",ubah_jadwal,,,14 september,jam 10,,,,,train
+M0285,kak mau bikin janji sama dokter 5 kamis pukul 16.00 untuk olesin fluor makasih,buat_janji,,kamis,,pukul 16.00,olesin fluor,Aplikasi fluoride,dokter 5,D5,train
+M0286,"permisi, lusa siang masih ada slot kosong? makasih",tanya_ketersediaan,,lusa,,siang,,,,,train
+M0287,"halo kak, cek jadwal dokter gigi anak jumat depan dong kak",tanya_ketersediaan,,jumat depan,,,,,dokter gigi anak,D5,train
+M0288,bisa geser jadwal dokter 4 sabtu depan ke tanggal 11 nov ga? makasih,ubah_jadwal,,tanggal 11 nov,sabtu depan,,,,dokter 4,D4,train
+M0289,"hai min, permisi, saya hana anggraini, mau daftar fluoride tgl 28 terima kasih ka",buat_janji,hana anggraini,tgl 28,,,fluoride,Aplikasi fluoride,,,train
+M0290,"selamat pagi, mau janji ketemu dokter 2 selasa ini jam 14 makasih",buat_janji,,selasa ini,,jam 14,,,dokter 2,D2,train
+M0291,slot jumat depan sekitar jam 19 masih available ga? mohon info ya,tanya_ketersediaan,,jumat depan,,sekitar jam 19,,,,,train
+M0292,assalamualaikum admin tq,lainnya,,,,,,,,,train
+M0293,"selamat pagi, permisi, saya hana santoso, mau daftar konsul besok makasih",buat_janji,hana santoso,besok,,,konsul,Konsultasi,,,train
+M0294,"halo kak, a.n maya utami mau batal janji lusa, maaf ya makasih",batal_janji,maya utami,lusa,,,,,,,train
+M0295,"hai min, klinik buka hari minggu ga? terima kasih kak",tanya_info,,,,,,,,,train
+M0296,"pagi dok, slot sabtu depan pukul 15.00 masih available ga?",tanya_ketersediaan,,sabtu depan,,pukul 15.00,,,,,train
+M0297,"selamat pagi, kak mau bikin janji sama dokter 1 tgl 17 jam 13 untuk cabut gigi terima kasih kak",buat_janji,,tgl 17,,jam 13,cabut gigi,Pencabutan gigi,dokter 1,D1,train
+M0298,"hai min, slot tgl 25 jam 7 sore masih available ga?",tanya_ketersediaan,,tgl 25,,jam 7 sore,,,,,train
+M0299,cancel operasi gigi bungsu 30 november ya mohon info ya,batal_janji,,30 november,,,operasi gigi bungsu,Odontektomi,,,train
+M0300,"halo kak, mau tanya, minggu depan ada jadwal kosong buat cabut gigi?",tanya_ketersediaan,,minggu depan,,,cabut gigi,Pencabutan gigi,,,train
+M0301,cek jadwal dokter 5 senin dong kak terima kasih kak,tanya_ketersediaan,,senin,,,,,dokter 5,D5,train
+M0302,"hai min, tolong dijadwalkan kontrol behel untuk senin jam 10.45 ya terima kasih kak",buat_janji,,senin,,jam 10.45,kontrol behel,Kontrol behel,,,train
+M0303,min dokter ortho praktek rabu ga? terima kasih ka,tanya_ketersediaan,,rabu,,,,,dokter ortho,D2,train
+M0304,"pagi dok, jam berapa aja yang kosong tanggal 14 okt buat scaling?",tanya_ketersediaan,,tanggal 14 okt,,,scaling,Scaling,,,train
+M0305,"pagi dok, bsa geser jadwal dr 3 jumat ini ke lusa ga? mohon info ya",ubah_jadwal,,lusa,jumat ini,,,,dr 3,D3,train
+M0306,"halo kak, cancel bersihin karang gigi 30 september ya",batal_janji,,30 september,,,bersihin karang gigi,Scaling,,,train
+M0307,"selamat pagi, booking periksa gigi dong kak hari ini terima kasih kak",buat_janji,,hari ini,,,periksa gigi,Konsultasi,,,train
+M0308,"hai min, min tolong batalkan jadwal dokter ortho tgl 9, saya lagi sakit terima kasih kak",batal_janji,,tgl 9,,,,,dokter ortho,D2,train
+M0309,"pagi dok, mau booking dokter bedah mulut tanggal 6 sep pukul 10.00, buat cabut gigi bungsu terima kasih kak",buat_janji,,tanggal 6 sep,,pukul 10.00,cabut gigi bungsu,Odontektomi,dokter bedah mulut,D4,train
+M0310,boleh minta jadwal tambal gigi berlubang senin ini? saya rafi hakim,buat_janji,rafi hakim,senin ini,,,tambal gigi berlubang,Tambal gigi,,,train
+M0311,slot sabtu depan jam 11 masih available ga? mohon info ya,tanya_ketersediaan,,sabtu depan,,jam 11,,,,,train
+M0312,"halo kak, berapa biaya konsultasi? mohon info ya",tanya_info,,,,,konsultasi,Konsultasi,,,train
+M0313,a.n Anisa Permata mau olesin fluor jumat depan jam 7 sore ya kak mohon info ya,buat_janji,Anisa Permata,jumat depan,,jam 7 sore,olesin fluor,Aplikasi fluoride,,,train
+M0314,min dr 3 praktek senin depan ga? makasih,tanya_ketersediaan,,senin depan,,,,,dr 3,D3,train
+M0315,bisa pakai bpjs ga?,tanya_info,,,,,,,,,train
+M0316,"halo kak, mau booking psa tgl 11 jam 9 bisa ga?",buat_janji,,tgl 11,,jam 9,psa,Perawatan saluran akar,,,train
+M0317,boleh minta jadwal pemasangan behel hari ini? saya agus santoso,buat_janji,agus santoso,hari ini,,,pemasangan behel,Pemasangan behel,,,train
+M0318,"permisi, mohon dibatalkan jadwal sekitar jam 14 sabtu ini, anak saya demam",batal_janji,,sabtu ini,,sekitar jam 14,,,,,train
+M0319,"pagi dok, bisa geser jadwal dr 3 sabtu depan ke senin ini ga? mohon info ya",ubah_jadwal,,senin ini,sabtu depan,,,,dr 3,D3,train
+M0320,"pagi dok, a.n bima rahmawati mau batal janji minggu depan, maaf ya mohon info ya",batal_janji,bima rahmawati,minggu depan,,,,,,,train
+M0321,selamat siang ka,lainnya,,,,,,,,,train
+M0322,cek jadwal dokter 2 tanggal 13 nov dong kak mohon info ya,tanya_ketersediaan,,tanggal 13 nov,,,,,dokter 2,D2,train
+M0323,"permisi, saya Joko Lestari ga jadi ke klinik tgl 9 jam 9, mohon dibatalkan",batal_janji,Joko Lestari,tgl 9,,jam 9,,,,,train
+M0324,"permisi, permisi, saya Kevin Purnama, mau reschedule janji selasa depan ke tgl 25 terima kasih kak",ubah_jadwal,Kevin Purnama,tgl 25,selasa depan,,,,,,train
+M0325,"saya mau periksa, ada gigi berlubang. bisa selasa depan jam 16? makasih",buat_janji,,selasa depan,,jam 16,,,,,train
+M0326,"pagi dok, bisa bayar pakai QRIS? ya",tanya_info,,,,,,,,,train
+M0327,kak mau ganti jadwal fluoride yang rabu depan jadi sabtu ini jam 6 sore bisa?,ubah_jadwal,,sabtu ini,rabu depan,jam 6 sore,fluoride,Aplikasi fluoride,,,train
+M0328,bisa geser jadwal dokter gigi anak sabtu depan ke rabu ini ga? makasih,ubah_jadwal,,rabu ini,sabtu depan,,,,dokter gigi anak,D5,train
+M0329,"hai min, booking cabut gigi geraham dong kak kamis depan makasih",buat_janji,,kamis depan,,,cabut gigi geraham,Pencabutan gigi,,,train
+M0330,noted tq,lainnya,,,,,,,,,train
+M0331,baik admin tq,lainnya,,,,,,,,,train
+M0332,"pagi dok, mau tanya, selasa depan ada jadwal kosong buat psa? ya",tanya_ketersediaan,,selasa depan,,,psa,Perawatan saluran akar,,,train
+M0333,oke admin nanti saya kabari lagi,lainnya,,,,,,,,,train
+M0334,"permisi, saya aisyah saputra, mau daftar cabut gigi selasa depan",buat_janji,aisyah saputra,selasa depan,,,cabut gigi,Pencabutan gigi,,,train
+M0335,"selamat pagi, booking odontektomi dong ka sabtu",buat_janji,,sabtu,,,odontektomi,Odontektomi,,,train
+M0336,"hai min, mau janji ketemu dr 2 besok jam 12 siang",buat_janji,,besok,,jam 12 siang,,,dr 2,D2,train
+M0337,"pagi dok, booking fluoride dong kak rabu ini",buat_janji,,rabu ini,,,fluoride,Aplikasi fluoride,,,train
+M0338,bisa pakai bpjs ga? makasih,tanya_info,,,,,,,,,train
+M0339,"pagi dok, kak, janji sabtu ini ganti ke dokter 2 aja bisa? makasih",ubah_jadwal,,,sabtu ini,,,,dokter 2,D2,train
+M0340,"hai min, a.n Hendra Rahmawati mau nambal gigi anak saya tgl 22 jam 10 pagi ya kak makasih",buat_janji,Hendra Rahmawati,tgl 22,,jam 10 pagi,nambal gigi anak saya,Tambal gigi anak,,,train
+M0341,"permisi, saya agus wibowo, mau reschedule janji selasa ini ke 20 september",ubah_jadwal,agus wibowo,20 september,selasa ini,,,,,,train
+M0342,"permisi, besok masih bisa buka behel ga kak? makasih",tanya_ketersediaan,,besok,,,buka behel,Pelepasan behel,,,train
+M0343,a.n nanda maulana mau pembersihan karang gigi rabu ini jam 4 sore ya kak,buat_janji,nanda maulana,rabu ini,,jam 4 sore,pembersihan karang gigi,Scaling,,,train
+M0344,"halo ka, mohon dibatalkan jadwal pukul 16.00 selasa, anak saya demam",batal_janji,,selasa,,pukul 16.00,,,,,train
+M0345,"hai min, cek jadwal dokter 4 minggu depan dong ka",tanya_ketersediaan,,minggu depan,,,,,dokter 4,D4,train
+M0346,assalamualaikum thanks,lainnya,,,,,,,,,train
+M0347,"hai min, kak mau ganti jadwal tambal gigi yang 15 september jadi minggu depan siang bisa?",ubah_jadwal,,minggu depan,15 september,siang,tambal gigi,Tambal gigi,,,train
+M0348,"permisi, kalau mau cek gigi perlu bawa apa aja?",tanya_info,,,,,cek gigi,Konsultasi,,,train
+M0349,"halo kak, min dokter 1 praktek sabtu ini ga?",tanya_ketersediaan,,sabtu ini,,,,,dokter 1,D1,train
+M0350,"halo ka, mau booking dokter 2 selasa siang, buat pasang behel",buat_janji,,selasa,,siang,pasang behel,Pemasangan behel,dokter 2,D2,train
+M0351,"pagi dok, mau buat janji konsultasi atas nama Tiara Febrianti jumat ya mohon info ya",buat_janji,Tiara Febrianti,jumat,,,konsultasi,Konsultasi,,,train
+M0352,slot senin ini jam 11 masih available ga?,tanya_ketersediaan,,senin ini,,jam 11,,,,,train
+M0353,"halo kak, mau booking aplikasi fluoride tgl 21 pukul 16.00 bisa ga?",buat_janji,,tgl 21,,pukul 16.00,aplikasi fluoride,Aplikasi fluoride,,,train
+M0354,reschedule pemutihan gigi dari jumat ke tgl 1 bisa kak? mohon info ya,ubah_jadwal,,tgl 1,jumat,,pemutihan gigi,Bleaching,,,train
+M0355,"permisi, ka buka sampai jam berapa? mohon info ya",tanya_info,,,,,,,,,train
+M0356,"halo kak, booking kontrol kawat gigi dong kak tgl 11",buat_janji,,tgl 11,,,kontrol kawat gigi,Kontrol behel,,,train
+M0357,"halo kak, berapa biaya rawat saluran akar?",tanya_info,,,,,rawat saluran akar,Perawatan saluran akar,,,train
+M0358,cek jadwal dr 1 tgl 2 dong ka terima kasih ka,tanya_ketersediaan,,tgl 2,,,,,dr 1,D1,train
+M0359,"kak, janji sabtu depan ganti ke dokter 3 aja bsa? makasih",ubah_jadwal,,,sabtu depan,,,,dokter 3,D3,train
+M0360,siap kak tq,lainnya,,,,,,,,,train
+M0361,reschedule buka behel dari selasa ini ke kamis bisa ka?,ubah_jadwal,,kamis,selasa ini,,buka behel,Pelepasan behel,,,train
+M0362,ok kak mantap,lainnya,,,,,,,,,train
+M0363,kak mau ganti jadwal cabut gigi yang tanggal 10 okt jadi sabtu depan pukul 19.00 bsa?,ubah_jadwal,,sabtu depan,tanggal 10 okt,pukul 19.00,cabut gigi,Pencabutan gigi,,,train
+M0364,"permisi, kalau mau lepas behel perlu bawa apa aja? terima kasih ka",tanya_info,,,,,lepas behel,Pelepasan behel,,,train
+M0365,mau janji ketemu dokter 3 tgl 13 jam 12,buat_janji,,tgl 13,,jam 12,,,dokter 3,D3,train
+M0366,assalamualaikum admin mantap,lainnya,,,,,,,,,train
+M0367,"permisi, a.n fajar hidayat mau buka behel lusa pukul 18.00 ya kak",buat_janji,fajar hidayat,lusa,,pukul 18.00,buka behel,Pelepasan behel,,,train
+M0368,"hai min, berapa biaya nambal gigi anak saya? ya",tanya_info,,,,,nambal gigi anak saya,Tambal gigi anak,,,train
+M0369,"hai min, min jadwal saya selasa bsa dimundurin ke besok pukul 12.00?",ubah_jadwal,,besok,selasa,pukul 12.00,,,,,train
+M0370,assalamualaikum dok thanks,lainnya,,,,,,,,,train
+M0371,"halo kak, mau tanya, jumat ini ada jadwal kosong buat periksa gigi anak? ya",tanya_ketersediaan,,jumat ini,,,periksa gigi anak,Pemeriksaan gigi anak,,,train
+M0372,"maaf kak, gabisa dateng tanggal 3 sep, batalin aja dulu ya",batal_janji,,tanggal 3 sep,,,,,,,train
+M0373,"pagi dok, kak, janji selasa ini ganti ke dokter 1 aja bisa? mohon info ya",ubah_jadwal,,,selasa ini,,,,dokter 1,D1,train
+M0374,"hai min, saya mau periksa, ada gigi berlubang. bisa kamis sore? mohon info ya",buat_janji,,kamis,,sore,,,,,train
+M0375,"selamat pagi, mau buat janji rawat saluran akar atas nama Bima Febrianti sabtu ya",buat_janji,Bima Febrianti,sabtu,,,rawat saluran akar,Perawatan saluran akar,,,train
+M0376,dokter 5 ada jadwal kosong selasa ga?,tanya_ketersediaan,,selasa,,,,,dokter 5,D5,train
+M0377,dokter 2 ada jadwal kosong rabu ga?,tanya_ketersediaan,,rabu,,,,,dokter 2,D2,train
+M0378,"permisi, a.n Adi Kusuma mau konsultasi tgl 6 jam 11 ya kak",buat_janji,Adi Kusuma,tgl 6,,jam 11,konsultasi,Konsultasi,,,train
+M0379,"halo ka, mau janji ketemu dokter ortho besok siang",buat_janji,,besok,,siang,,,dokter ortho,D2,train
+M0380,"saya mau periksa, ada gigi berlubang. bisa senin sekitar jam 18? mohon info ya",buat_janji,,senin,,sekitar jam 18,,,,,train
+M0381,apakah ada dokter gigi anak?,tanya_info,,,,,,,,,train
+M0382,kak mau ganti jadwal pencabutan gigi yang jumat jadi tgl 18 pukul 9.00 bisa? terima kasih ka,ubah_jadwal,,tgl 18,jumat,pukul 9.00,pencabutan gigi,Pencabutan gigi,,,train
+M0383,"selamat pagi, mau buat janji odontektomi atas nama Umar Kurniawan tgl 15 ya",buat_janji,Umar Kurniawan,tgl 15,,,odontektomi,Odontektomi,,,train
+M0384,"selamat pagi, klinik buka hari minggu ga?",tanya_info,,,,,,,,,train
+M0385,tolong dijadwalkan aktivasi behel untuk rabu sekitar jam 19 ya,buat_janji,,rabu,,sekitar jam 19,aktivasi behel,Kontrol behel,,,train
+M0386,noted,lainnya,,,,,,,,,train
+M0387,"halo kak, tolong dijadwalkan bleaching untuk sabtu jam 7 sore ya makasih",buat_janji,,sabtu,,jam 7 sore,bleaching,Bleaching,,,train
+M0388,mau janji ketemu dokter 5 sabtu jam 17 makasih,buat_janji,,sabtu,,jam 17,,,dokter 5,D5,train
+M0389,"selamat pagi, boleh minta jadwal kontrol kawat gigi kamis depan? saya Wulan Purnama",buat_janji,Wulan Purnama,kamis depan,,,kontrol kawat gigi,Kontrol behel,,,train
+M0390,"hai min, estimasi lama perawatan saluran akar berapa menit?",tanya_info,,,,,perawatan saluran akar,Perawatan saluran akar,,,train
+M0391,"maaf kak, gabisa dateng sabtu, batalin aja dulu",batal_janji,,sabtu,,,,,,,train
+M0392,"hai min, maaf kak, gabisa dateng selasa, batalin aja dulu mohon info ya",batal_janji,,selasa,,,,,,,train
+M0393,"permisi, lokasi klinik di mana ya? mohon info ya",tanya_info,,,,,,,,,train
+M0394,mau janji ketemu dokter gigi anak senin pukul 12.00 terima kasih kak,buat_janji,,senin,,pukul 12.00,,,dokter gigi anak,D5,train
+M0395,kalau mau periksa gigi perlu bawa apa aja?,tanya_info,,,,,periksa gigi,Konsultasi,,,train
+M0396,boleh minta jadwal scaling gigi minggu depan? saya Putri Kurniawan ya,buat_janji,Putri Kurniawan,minggu depan,,,scaling gigi,Scaling,,,train
+M0397,"permisi, min, bisa daftar bersihin karang gigi jam 11 siang sabtu depan? makasih",buat_janji,,sabtu depan,,jam 11 siang,bersihin karang gigi,Scaling,,,train
+M0398,"pagi dok, ada parkir mobil ga?",tanya_info,,,,,,,,,train
+M0399,"permisi, minggu depan masih bisa cabut gigi bungsu ga kak?",tanya_ketersediaan,,minggu depan,,,cabut gigi bungsu,Odontektomi,,,validasi
+M0400,"selamat pagi, mau buat janji nambal gigi anak saya atas nama putri maulana sabtu depan ya makasih",buat_janji,putri maulana,sabtu depan,,,nambal gigi anak saya,Tambal gigi anak,,,train
+M0401,"selamat pagi, kalau mau nambal gigi anak saya perlu bawa apa aja?",tanya_info,,,,,nambal gigi anak saya,Tambal gigi anak,,,train
+M0402,"permisi, lokasi klinik di mana ya?",tanya_info,,,,,,,,,validasi
+M0403,"halo ka, a.n Ahmad Hidayat mau aplikasi fluoride senin pukul 12.00 ya ka",buat_janji,Ahmad Hidayat,senin,,pukul 12.00,aplikasi fluoride,Aplikasi fluoride,,,train
+M0404,noted admin sip,lainnya,,,,,,,,,train
+M0405,"pagi dok, cancel konsultasi 27 oktober ya",batal_janji,,27 oktober,,,konsultasi,Konsultasi,,,train
+M0406,ok nanti saya kabari lagi,lainnya,,,,,,,,,train
+M0407,"saya mau periksa, ada gigi berlubang. bisa selasa jam 12? terima kasih kak",buat_janji,,selasa,,jam 12,,,,,train
+M0408,"permisi, apakah ada dokter gigi anak?",tanya_info,,,,,,,,,validasi
+M0409,"permisi, booking bleaching gigi dong kak selasa",buat_janji,,selasa,,,bleaching gigi,Bleaching,,,train
+M0410,"halo ka, saya hendra cahyono ga jadi ke klinik rabu ini jam 9, mohon dibatalkan",batal_janji,hendra cahyono,rabu ini,,jam 9,,,,,train
+M0411,"pagi dok, boleh minta jadwal odontektomi sabtu? saya Umar Hakim terima kasih kak",buat_janji,Umar Hakim,sabtu,,,odontektomi,Odontektomi,,,train
+M0412,booking pasang kawat gigi dong kak tanggal 8 okt,buat_janji,,tanggal 8 okt,,,pasang kawat gigi,Pemasangan behel,,,train
+M0413,"permisi, saya Putra Utami ga jadi ke klinik selasa depan jam 14, mohon dibatalkan",batal_janji,Putra Utami,selasa depan,,jam 14,,,,,train
+M0414,min dr 2 praktek 8 september ga? ya,tanya_ketersediaan,,8 september,,,,,dr 2,D2,validasi
+M0415,cancel psa tgl 15 ya,batal_janji,,tgl 15,,,psa,Perawatan saluran akar,,,train
+M0416,bisa geser jadwal dokter 5 selasa ke selasa ga? makasih,ubah_jadwal,,selasa,selasa,,,,dokter 5,D5,train
+M0417,minta alamat lengkapnya dong ya,tanya_info,,,,,,,,,validasi
+M0418,"selamat pagi, cek jadwal dokter 3 rabu dong kak terima kasih kak",tanya_ketersediaan,,rabu,,,,,dokter 3,D3,validasi
+M0419,"pagi dok, saya mau periksa, ada gigi berlubang. bsa rabu siang? makasih",buat_janji,,rabu,,siang,,,,,validasi
+M0420,"maaf kak, gabisa dateng kamis depan, batalin aja dulu ya",batal_janji,,kamis depan,,,,,,,validasi
+M0421,"permisi, a.n wulan wibowo mau pemutihan gigi rabu jam 13 ya kak ya",buat_janji,wulan wibowo,rabu,,jam 13,pemutihan gigi,Bleaching,,,validasi
+M0422,"selamat pagi, apakah ada dokter gigi anak?",tanya_info,,,,,,,,,validasi
+M0423,kak mau bikin janji sama dr 2 kamis ini jam 14 untuk lepas behel ya,buat_janji,,kamis ini,,jam 14,lepas behel,Pelepasan behel,dr 2,D2,validasi
+M0424,lokasi klinik di mana ya? makasih,tanya_info,,,,,,,,,validasi
+M0425,"halo kak, halo kak, mau booking konsul selasa ini pukul 10.00 bisa ga? mohon info ya",buat_janji,,selasa ini,,pukul 10.00,konsul,Konsultasi,,,validasi
+M0426,"permisi, mau tanya, 1 november ada jadwal kosong buat odontektomi? mohon info ya",tanya_ketersediaan,,1 november,,,odontektomi,Odontektomi,,,validasi
+M0427,"pagi dok, mohon dibatalkan jadwal jam 18.45 jumat depan, anak saya demam terima kasih kak",batal_janji,,jumat depan,,jam 18.45,,,,,validasi
+M0428,"permisi, kak, janji selasa ini ganti ke dokter bedah mulut aja bisa? mohon info ya",ubah_jadwal,,,selasa ini,,,,dokter bedah mulut,D4,train
+M0429,min jadwal saya kamis ini bisa dimundurin ke selasa pukul 11.00?,ubah_jadwal,,selasa,kamis ini,pukul 11.00,,,,,train
+M0430,"min, bisa daftar tambal gigi anak jam 12 tgl 19? makasih",buat_janji,,tgl 19,,jam 12,tambal gigi anak,Tambal gigi anak,,,validasi
+M0431,"halo kak, estimasi lama olesin fluor berapa menit?",tanya_info,,,,,olesin fluor,Aplikasi fluoride,,,validasi
+M0432,halo thanks,lainnya,,,,,,,,,validasi
+M0433,"halo kak, kak mau bikin janji sama dr 2 senin ini jam 9.45 untuk buka behel",buat_janji,,senin ini,,jam 9.45,buka behel,Pelepasan behel,dr 2,D2,validasi
+M0434,"pagi dok, minta alamat lengkapnya dong ya",tanya_info,,,,,,,,,validasi
+M0435,"hai min, tgl 15 masih bisa perawatan saluran akar ga ka?",tanya_ketersediaan,,tgl 15,,,perawatan saluran akar,Perawatan saluran akar,,,validasi
+M0436,"halo ka, mau booking aplikasi fluoride minggu depan jam 11.15 bsa ga? ya",buat_janji,,minggu depan,,jam 11.15,aplikasi fluoride,Aplikasi fluoride,,,validasi
+M0437,bisa bayar pakai QRIS?,tanya_info,,,,,,,,,validasi
+M0438,selamat pagi admin mantap,lainnya,,,,,,,,,validasi
+M0439,mau buat janji pasang behel atas nama Putra Wijaya rabu ini ya,buat_janji,Putra Wijaya,rabu ini,,,pasang behel,Pemasangan behel,,,validasi
+M0440,"permisi, mau tanya, jumat ini ada jadwal kosong buat kontrol gigi anak?",tanya_ketersediaan,,jumat ini,,,kontrol gigi anak,Pemeriksaan gigi anak,,,validasi
+M0441,"hai min, min, bsa daftar nambal gigi anak saya sore lusa?",buat_janji,,lusa,,sore,nambal gigi anak saya,Tambal gigi anak,,,validasi
+M0442,"halo kak, lokasi klinik di mana ya?",tanya_info,,,,,,,,,validasi
+M0443,dokter 3 ada jadwal kosong kamis depan ga? makasih,tanya_ketersediaan,,kamis depan,,,,,dokter 3,D3,validasi
+M0444,mau cancel janji aplikasi fluoride tanggal 14 sep pukul 14.00,batal_janji,,tanggal 14 sep,,pukul 14.00,aplikasi fluoride,Aplikasi fluoride,,,validasi
+M0445,"selamat pagi, reschedule nambal gigi anak saya dari rabu ke tgl 6 bisa kak? mohon info ya",ubah_jadwal,,tgl 6,rabu,,nambal gigi anak saya,Tambal gigi anak,,,train
+M0446,"permisi, saya mau periksa, ada gigi berlubang. bsa sabtu ini jam 12? makasih",buat_janji,,sabtu ini,,jam 12,,,,,validasi
+M0447,"pagi dok, a.n putri susanto, janji tambal gigi anak tgl 27 mau dipindah ke sabtu depan terima kasih ka",ubah_jadwal,putri susanto,sabtu depan,tgl 27,,tambal gigi anak,Tambal gigi anak,,,train
+M0448,"hai min, min dr 4 praktek besok ga?",tanya_ketersediaan,,besok,,,,,dr 4,D4,validasi
+M0449,"halo kak, minta alamat lengkapnya dong",tanya_info,,,,,,,,,validasi
+M0450,"selamat pagi, booking cabut gigi dong kak senin ini",buat_janji,,senin ini,,,cabut gigi,Pencabutan gigi,,,validasi
+M0451,apakah ada dokter gigi anak? ya,tanya_info,,,,,,,,,validasi
+M0452,"selamat pagi, maaf kak, gabisa dateng jumat, batalin aja dulu terima kasih kak",batal_janji,,jumat,,,,,,,validasi
+M0453,"hai min, mau tanya, senin ada jadwal kosong buat aplikasi fluoride?",tanya_ketersediaan,,senin,,,aplikasi fluoride,Aplikasi fluoride,,,validasi
+M0454,"selamat pagi, tolong dijadwalkan pembersihan karang gigi untuk hari ini jam 11 ya mohon info ya",buat_janji,,hari ini,,jam 11,pembersihan karang gigi,Scaling,,,validasi
+M0455,"selamat pagi, mohon dibatalkan jadwal jam 13 kamis, anak saya demam makasih",batal_janji,,kamis,,jam 13,,,,,validasi
+M0456,"hai min, saya mau periksa, ada gigi berlubang. bisa kamis ini jam 12? makasih",buat_janji,,kamis ini,,jam 12,,,,,validasi
+M0457,"halo kak, bisa geser jadwal dokter bedah mulut sabtu depan ke besok ga? ya",ubah_jadwal,,besok,sabtu depan,,,,dokter bedah mulut,D4,validasi
+M0458,"halo kak, konsul sakit gak ya kak? mohon info ya",tanya_info,,,,,konsul,Konsultasi,,,validasi
+M0459,"halo ka, mau booking dokter ortho kamis depan jam 15.30, buat kontrol kawat gigi",buat_janji,,kamis depan,,jam 15.30,kontrol kawat gigi,Kontrol behel,dokter ortho,D2,validasi
+M0460,"selamat pagi, boleh minta jadwal pembersihan karang gigi rabu depan? saya rani hakim",buat_janji,rani hakim,rabu depan,,,pembersihan karang gigi,Scaling,,,validasi
+M0461,ok tq,lainnya,,,,,,,,,validasi
+M0462,"pagi dok, saya mau periksa, ada gigi berlubang. bisa jumat sekitar jam 19?",buat_janji,,jumat,,sekitar jam 19,,,,,validasi
+M0463,"hai min, min dr 3 praktek 22 november ga? mohon info ya",tanya_ketersediaan,,22 november,,,,,dr 3,D3,validasi
+M0464,mau janji ketemu dokter 3 tgl 23 jam 18 mohon info ya,buat_janji,,tgl 23,,jam 18,,,dokter 3,D3,validasi
+M0465,"hai min, cek jadwal dokter 1 jumat ini dong kak",tanya_ketersediaan,,jumat ini,,,,,dokter 1,D1,validasi
+M0466,ok kak terima kasih,lainnya,,,,,,,,,validasi
+M0467,"hai min, boleh minta jadwal nambal gigi sabtu? saya bella santoso ya",buat_janji,bella santoso,sabtu,,,nambal gigi,Tambal gigi,,,validasi
+M0468,bisa pakai BPJS ga?,tanya_info,,,,,,,,,validasi
+M0469,booking kontrol behel dong ka senin depan terima kasih ka,buat_janji,,senin depan,,,kontrol behel,Kontrol behel,,,validasi
+M0470,"selamat pagi, permisi, saya vina kusuma, mau daftar cek gigi anak 13 oktober terima kasih kak",buat_janji,vina kusuma,13 oktober,,,cek gigi anak,Pemeriksaan gigi anak,,,validasi
+M0471,kalau mau buka behel perlu bawa apa aja? ya,tanya_info,,,,,buka behel,Pelepasan behel,,,validasi
+M0472,"hai min, bisa geser jadwal dr 2 rabu depan ke selasa ga? terima kasih kak",ubah_jadwal,,selasa,rabu depan,,,,dr 2,D2,validasi
+M0473,minggu depan masih bisa rawat saluran akar ga kak?,tanya_ketersediaan,,minggu depan,,,rawat saluran akar,Perawatan saluran akar,,,validasi
+M0474,tgl 4 sore masih ada slot kosong?,tanya_ketersediaan,,tgl 4,,sore,,,,,validasi
+M0475,ok admin terima kasih,lainnya,,,,,,,,,validasi
+M0476,dokter gigi anak ada jadwal kosong lusa ga?,tanya_ketersediaan,,lusa,,,,,dokter gigi anak,D5,validasi
+M0477,kalau mau scaling perlu bawa apa aja? ya,tanya_info,,,,,scaling,Scaling,,,test
+M0478,"pagi dok, slot selasa ini jam 11 siang masih available ga? terima kasih kak",tanya_ketersediaan,,selasa ini,,jam 11 siang,,,,,validasi
+M0479,"permisi, reschedule cek gigi anak dari rabu ke tgl 5 bisa kak?",ubah_jadwal,,tgl 5,rabu,,cek gigi anak,Pemeriksaan gigi anak,,,validasi
+M0480,"hai min, mau ubah jam janji senin jadi jam 12 siang ya kak",ubah_jadwal,,,senin,jam 12 siang,,,,,validasi
+M0481,"halo ka, mau booking cabut gigi geraham tanggal 27 nov jam 15 bisa ga?",buat_janji,,tanggal 27 nov,,jam 15,cabut gigi geraham,Pencabutan gigi,,,validasi
+M0482,"halo ka, min jadwal saya sabtu depan bisa dimundurin ke sabtu depan jam 19? mohon info ya",ubah_jadwal,,sabtu depan,sabtu depan,jam 19,,,,,validasi
+M0483,"selamat pagi, mau janji ketemu dokter 1 rabu depan jam 18.45 ya",buat_janji,,rabu depan,,jam 18.45,,,dokter 1,D1,validasi
+M0484,"halo kak, min dokter gigi anak praktek senin ga?",tanya_ketersediaan,,senin,,,,,dokter gigi anak,D5,validasi
+M0485,"permisi, reschedule pemasangan behel dari tgl 28 ke senin bisa kak?",ubah_jadwal,,senin,tgl 28,,pemasangan behel,Pemasangan behel,,,validasi
+M0486,"pagi dok, a.n Fajar Sulistyo, janji periksa gigi tgl 4 mau dipindah ke rabu ini mohon info ya",ubah_jadwal,Fajar Sulistyo,rabu ini,tgl 4,,periksa gigi,Konsultasi,,,validasi
+M0487,"selamat pagi, cek jadwal dr 3 tgl 11 dong kak makasih",tanya_ketersediaan,,tgl 11,,,,,dr 3,D3,test
+M0488,"selamat pagi, maaf kak, gabisa dateng selasa, batalin aja dulu makasih",batal_janji,,selasa,,,,,,,validasi
+M0489,"halo kak, cek jadwal dokter 1 kamis depan dong kak",tanya_ketersediaan,,kamis depan,,,,,dokter 1,D1,test
+M0490,"hai min, ada parkir mobil ga?",tanya_info,,,,,,,,,test
+M0491,mau janji ketemu dokter gigi anak kamis sekitar jam 13,buat_janji,,kamis,,sekitar jam 13,,,dokter gigi anak,D5,validasi
+M0492,"permisi, kalau mau tambal gigi anak perlu bawa apa aja? mohon info ya",tanya_info,,,,,tambal gigi anak,Tambal gigi anak,,,test
+M0493,kak mau bikin janji sama dr 3 selasa depan jam 14 untuk bleaching gigi terima kasih kak,buat_janji,,selasa depan,,jam 14,bleaching gigi,Bleaching,dr 3,D3,validasi
+M0494,"halo kak, jam berapa aja yang kosong kamis ini buat pencabutan gigi? ya",tanya_ketersediaan,,kamis ini,,,pencabutan gigi,Pencabutan gigi,,,test
+M0495,a.n anisa lestari mau periksa gigi anak lusa siang ya ka terima kasih ka,buat_janji,anisa lestari,lusa,,siang,periksa gigi anak,Pemeriksaan gigi anak,,,validasi
+M0496,19 september jam 10 pagi masih ada slot kosong? makasih,tanya_ketersediaan,,19 september,,jam 10 pagi,,,,,test
+M0497,"selamat pagi, reschedule odontektomi dari tgl 3 ke tgl 31 bisa kak? makasih",ubah_jadwal,,tgl 31,tgl 3,,odontektomi,Odontektomi,,,validasi
+M0498,"permisi, bisa pakai bpjs ga? makasih",tanya_info,,,,,,,,,test
+M0499,"pagi dok, mau janji ketemu dokter 2 besok jam 10 pagi",buat_janji,,besok,,jam 10 pagi,,,dokter 2,D2,validasi
+M0500,boleh minta jadwal bleaching jumat depan? saya Lestari Febrianti terima kasih kak,buat_janji,Lestari Febrianti,jumat depan,,,bleaching,Bleaching,,,validasi
+M0501,"halo kak, boleh minta jadwal periksa gigi anak minggu depan? saya adi permata",buat_janji,adi permata,minggu depan,,,periksa gigi anak,Pemeriksaan gigi anak,,,validasi
+M0502,"pagi dok, saya Indah Rahmawati ga jadi ke klinik lusa siang, mohon dibatalkan ya",batal_janji,Indah Rahmawati,lusa,,siang,,,,,validasi
+M0503,"selamat pagi, bsa geser jadwal dokter 2 senin ke rabu depan ga?",ubah_jadwal,,rabu depan,senin,,,,dokter 2,D2,validasi
+M0504,"halo kak, min, bisa daftar bersihin karang gigi jam 9 pagi jumat ini? mohon info ya",buat_janji,,jumat ini,,jam 9 pagi,bersihin karang gigi,Scaling,,,test
+M0505,"pagi dok, permisi, saya Sinta Maulana, mau daftar rawat saluran akar senin ya",buat_janji,Sinta Maulana,senin,,,rawat saluran akar,Perawatan saluran akar,,,test
+M0506,"selamat pagi, bisa geser jadwal dokter 3 jumat ke sabtu depan ga?",ubah_jadwal,,sabtu depan,jumat,,,,dokter 3,D3,validasi
+M0507,"halo kak, mau booking cek gigi hari ini pukul 17.00 bisa ga? terima kasih kak",buat_janji,,hari ini,,pukul 17.00,cek gigi,Konsultasi,,,test
+M0508,"hai min, jam berapa aja yang kosong rabu ini buat kontrol gigi anak? ya",tanya_ketersediaan,,rabu ini,,,kontrol gigi anak,Pemeriksaan gigi anak,,,test
+M0509,"selamat pagi, cancel scaling besok ya ya",batal_janji,,besok,,,scaling,Scaling,,,validasi
+M0510,"hai min, a.n kevin wijaya mau cabut gigi geraham jumat jam 16 ya ka",buat_janji,kevin wijaya,jumat,,jam 16,cabut gigi geraham,Pencabutan gigi,,,test
+M0511,"halo kak, kak saya batalin janji senin ini ya, ada urusan mendadak makasih",batal_janji,,senin ini,,,,,,,validasi
+M0512,"halo kak, permisi, saya lestari syahputra, mau reschedule janji 17 desember ke sabtu depan terima kasih kak",ubah_jadwal,lestari syahputra,sabtu depan,17 desember,,,,,,validasi
+M0513,"permisi, bisa geser jadwal dokter ortho 23 september ke tgl 5 ga? terima kasih ka",ubah_jadwal,,tgl 5,23 september,,,,dokter ortho,D2,validasi
+M0514,"saya mau periksa, ada gigi berlubang. bisa rabu ini sekitar jam 11? ya",buat_janji,,rabu ini,,sekitar jam 11,,,,,test
+M0515,"halo kak, halo kak, mau booking cek gigi selasa depan pagi bisa ga? makasih",buat_janji,,selasa depan,,pagi,cek gigi,Konsultasi,,,test
+M0516,"selamat pagi, kalau mau buka behel perlu bawa apa aja?",tanya_info,,,,,buka behel,Pelepasan behel,,,test
+M0517,berapa biaya odontektomi?,tanya_info,,,,,odontektomi,Odontektomi,,,test
+M0518,"pagi dok, kak mau bikin janji sama dr 2 selasa ini jam 2 siang untuk lepas behel",buat_janji,,selasa ini,,jam 2 siang,lepas behel,Pelepasan behel,dr 2,D2,test
+M0519,booking rawat saluran akar dong kak selasa,buat_janji,,selasa,,,rawat saluran akar,Perawatan saluran akar,,,test
+M0520,"hai min, tolong dijadwalkan kontrol gigi anak untuk kamis depan jam 15 ya terima kasih kak",buat_janji,,kamis depan,,jam 15,kontrol gigi anak,Pemeriksaan gigi anak,,,test
+M0521,"halo ka, min, bsa daftar aktivasi behel pukul 17.00 rabu ini?",buat_janji,,rabu ini,,pukul 17.00,aktivasi behel,Kontrol behel,,,test
+M0522,"hai min, saya mau majuin janji 2 september jadi kamis depan jam 14.15",ubah_jadwal,,kamis depan,2 september,jam 14.15,,,,,validasi
+M0523,"halo kak, dokter ortho ada jadwal kosong selasa ga? ya",tanya_ketersediaan,,selasa,,,,,dokter ortho,D2,test
+M0524,"min, bisa daftar scaling jam 17.45 18 november? makasih",buat_janji,,18 november,,jam 17.45,scaling,Scaling,,,test
+M0525,"permisi, min tolong batalkan jadwal dr 2 senin, saya lagi sakit",batal_janji,,senin,,,,,dr 2,D2,validasi
+M0526,"permisi, mau ubah jam janji kamis depan jadi jam 14.45 ya kak",ubah_jadwal,,,kamis depan,jam 14.45,,,,,validasi
+M0527,"selamat pagi, kak mau ganti jadwal pasang behel yang tanggal 25 sep jadi 6 oktober pukul 19.00 bisa? mohon info ya",ubah_jadwal,,6 oktober,tanggal 25 sep,pukul 19.00,pasang behel,Pemasangan behel,,,test
+M0528,selamat siang dok mantap,lainnya,,,,,,,,,validasi
+M0529,"pagi dok, permisi, saya Joko Kusuma, mau reschedule janji tgl 7 ke tanggal 22 okt makasih",ubah_jadwal,Joko Kusuma,tanggal 22 okt,tgl 7,,,,,,test
+M0530,"pagi dok, reschedule pasang kawat gigi dari besok ke jumat ini bsa ka?",ubah_jadwal,,jumat ini,besok,,pasang kawat gigi,Pemasangan behel,,,test
+M0531,mau ubah jam janji rabu depan jadi jam 18.30 ya kak makasih,ubah_jadwal,,,rabu depan,jam 18.30,,,,,test
+M0532,"kak, janji selasa depan ganti ke dokter gigi anak aja bisa? makasih",ubah_jadwal,,,selasa depan,,,,dokter gigi anak,D5,test
+M0533,assalamualaikum kak nanti saya kabari lagi,lainnya,,,,,,,,,validasi
+M0534,"permisi, saya putra purnama, mau daftar pemasangan behel sabtu ini",buat_janji,putra purnama,sabtu ini,,,pemasangan behel,Pemasangan behel,,,test
+M0535,"hai min, mohon dibatalkan jadwal pukul 17.00 senin, anak saya demam",batal_janji,,senin,,pukul 17.00,,,,,validasi
+M0536,"halo kak, halo kak, mau booking aktivasi behel minggu depan pagi bisa ga?",buat_janji,,minggu depan,,pagi,aktivasi behel,Kontrol behel,,,test
+M0537,hai kak sip,lainnya,,,,,,,,,validasi
+M0538,"selamat pagi, kak mau bikin janji sama dokter gigi anak senin ini jam 18.45 untuk cek gigi",buat_janji,,senin ini,,jam 18.45,cek gigi,Konsultasi,dokter gigi anak,D5,test
+M0539,"permisi, apakah ada dokter gigi anak? ya",tanya_info,,,,,,,,,test
+M0540,"halo kak, halo kak, mau booking cek gigi anak hari ini siang bsa ga? mohon info ya",buat_janji,,hari ini,,siang,cek gigi anak,Pemeriksaan gigi anak,,,test
+M0541,"halo ka, mau cancel janji olesin fluor selasa jam 10 pagi",batal_janji,,selasa,,jam 10 pagi,olesin fluor,Aplikasi fluoride,,,test
+M0542,"min tolong batalkan jadwal dokter 1 selasa depan, saya lagi sakit terima kasih kak",batal_janji,,selasa depan,,,,,dokter 1,D1,test
+M0543,"halo kak, bisa geser jadwal dr 1 senin depan ke jumat ga? mohon info ya",ubah_jadwal,,jumat,senin depan,,,,dr 1,D1,test
+M0544,"permisi, ada parkir mobil ga? makasih",tanya_info,,,,,,,,,test
+M0545,"hai min, estimasi lama odontektomi berapa menit?",tanya_info,,,,,odontektomi,Odontektomi,,,test
+M0546,bisa geser jadwal dokter 3 tgl 8 ke jumat ga? ya,ubah_jadwal,,jumat,tgl 8,,,,dokter 3,D3,test
+M0547,siap min tq,lainnya,,,,,,,,,validasi
+M0548,boleh minta jadwal kontrol behel sabtu depan? saya zahra santoso,buat_janji,zahra santoso,sabtu depan,,,kontrol behel,Kontrol behel,,,test
+M0549,saya mau majuin janji jumat depan jadi selasa jam 13.15 terima kasih kak,ubah_jadwal,,selasa,jumat depan,jam 13.15,,,,,test
+M0550,baik kak mantap,lainnya,,,,,,,,,test
+M0551,bisa pakai bpjs ga? mohon info ya,tanya_info,,,,,,,,,test
+M0552,baik min nanti saya kabari lagi,lainnya,,,,,,,,,test
+M0553,kak buka sampai jam berapa? makasih,tanya_info,,,,,,,,,test
+M0554,oke tq,lainnya,,,,,,,,,test
+M0555,"selamat pagi, saya rani wibowo ga jadi ke klinik kamis pukul 10.00, mohon dibatalkan",batal_janji,rani wibowo,kamis,,pukul 10.00,,,,,test
+M0556,"mau tanya, senin depan ada jadwal kosong buat kontrol behel?",tanya_ketersediaan,,senin depan,,,kontrol behel,Kontrol behel,,,test
+M0557,"hai min, min tolong batalkan jadwal dr 3 senin depan, saya lagi sakit ya",batal_janji,,senin depan,,,,,dr 3,D3,test
+M0558,"hai min, jam berapa aja yang kosong tgl 2 buat nambal gigi anak saya?",tanya_ketersediaan,,tgl 2,,,nambal gigi anak saya,Tambal gigi anak,,,test
+M0559,"hai min, apakah ada dokter gigi anak? ya",tanya_info,,,,,,,,,test
+M0560,tolong dijadwalkan cek gigi anak untuk besok jam 10 ya,buat_janji,,besok,,jam 10,cek gigi anak,Pemeriksaan gigi anak,,,test
+M0561,"permisi, a.n Zahra Setiawan mau nambal gigi senin sore ya kak mohon info ya",buat_janji,Zahra Setiawan,senin,,sore,nambal gigi,Tambal gigi,,,test
+M0562,"hai min, saya mau majuin janji tanggal 15 des jadi senin siang ya",ubah_jadwal,,senin,tanggal 15 des,siang,,,,,test
+M0563,"halo kak, kak saya batalin janji kamis ya, ada urusan mendadak makasih",batal_janji,,kamis,,,,,,,test
+M0564,selamat pagi kak thanks,lainnya,,,,,,,,,test
+M0565,ok dok mantap,lainnya,,,,,,,,,test
+M0566,"permisi, slot sabtu siang masih available ga?",tanya_ketersediaan,,sabtu,,siang,,,,,test
+M0567,oke admin sip,lainnya,,,,,,,,,test
+M0568,"halo kak, kak mau ganti jadwal odontektomi yang sabtu depan jadi besok siang bisa?",ubah_jadwal,,besok,sabtu depan,siang,odontektomi,Odontektomi,,,test
+M0569,"mau tanya, tgl 1 ada jadwal kosong buat bleaching gigi?",tanya_ketersediaan,,tgl 1,,,bleaching gigi,Bleaching,,,test
+M0570,"hai min, min jadwal saya senin bisa dimundurin ke senin depan jam 11 siang? ya",ubah_jadwal,,senin depan,senin,jam 11 siang,,,,,test
+M0571,"selamat pagi, min, bisa daftar buka behel jam 11 siang 27 november?",buat_janji,,27 november,,jam 11 siang,buka behel,Pelepasan behel,,,test
+M0572,"maaf kak, gabisa dateng tgl 3, batalin aja dulu terima kasih kak",batal_janji,,tgl 3,,,,,,,test
+M0573,"pagi dok, cek jadwal dokter 4 minggu depan dong kak ya",tanya_ketersediaan,,minggu depan,,,,,dokter 4,D4,test
+M0574,"permisi, cek jadwal dr 2 lusa dong kak",tanya_ketersediaan,,lusa,,,,,dr 2,D2,test
+M0575,"min, bisa daftar operasi gigi bungsu jam 13 25 november?",buat_janji,,25 november,,jam 13,operasi gigi bungsu,Odontektomi,,,test
+M0576,siap kak thanks,lainnya,,,,,,,,,test
+M0577,"selamat pagi, mohon dibatalkan jadwal sore senin, anak saya demam",batal_janji,,senin,,sore,,,,,test
+M0578,"permisi, slot tgl 25 jam 15 masih available ga? ya",tanya_ketersediaan,,tgl 25,,jam 15,,,,,test
+M0579,"permisi, saya rani rahmawati, mau daftar perawatan saluran akar hari ini",buat_janji,rani rahmawati,hari ini,,,perawatan saluran akar,Perawatan saluran akar,,,test
+M0580,"pagi dok, estimasi lama nambal gigi anak saya berapa menit?",tanya_info,,,,,nambal gigi anak saya,Tambal gigi anak,,,test
+M0581,"selamat pagi, mau buat janji psa atas nama Eka Syahputra lusa ya mohon info ya",buat_janji,Eka Syahputra,lusa,,,psa,Perawatan saluran akar,,,test
+M0582,"pagi dok, reschedule kontrol behel dari minggu depan ke kamis depan bisa ka?",ubah_jadwal,,kamis depan,minggu depan,,kontrol behel,Kontrol behel,,,test
+M0583,"pagi dok, mau cancel janji nambal gigi anak saya sabtu depan pukul 9.00 terima kasih ka",batal_janji,,sabtu depan,,pukul 9.00,nambal gigi anak saya,Tambal gigi anak,,,test
+M0584,"permisi, min, bisa daftar aplikasi fluoride pukul 11.00 rabu depan?",buat_janji,,rabu depan,,pukul 11.00,aplikasi fluoride,Aplikasi fluoride,,,test
+M0585,"hai min, permisi, saya Kevin Febrianti, mau reschedule janji jumat depan ke selasa depan ya",ubah_jadwal,Kevin Febrianti,selasa depan,jumat depan,,,,,,test
+M0586,"selamat pagi, slot sabtu jam 14.45 masih available ga?",tanya_ketersediaan,,sabtu,,jam 14.45,,,,,test
+M0587,oke dok mantap,lainnya,,,,,,,,,test
+M0588,"hai min, jam berapa aja yang kosong hari ini buat pencabutan gigi? ya",tanya_ketersediaan,,hari ini,,,pencabutan gigi,Pencabutan gigi,,,test
+M0589,"halo kak, mau janji ketemu dokter ortho rabu depan sekitar jam 14 makasih",buat_janji,,rabu depan,,sekitar jam 14,,,dokter ortho,D2,test
+M0590,min dokter 4 praktek sabtu depan ga?,tanya_ketersediaan,,sabtu depan,,,,,dokter 4,D4,test
+M0591,"permisi, min jadwal saya senin depan bisa dimundurin ke sabtu jam 18?",ubah_jadwal,,sabtu,senin depan,jam 18,,,,,test
+M0592,"hai min, mau booking dokter 5 sabtu pukul 15.00, buat kontrol gigi anak",buat_janji,,sabtu,,pukul 15.00,kontrol gigi anak,Pemeriksaan gigi anak,dokter 5,D5,test
+M0593,"pagi dok, boleh minta jadwal nambal gigi senin ini? saya Indah Santoso ya",buat_janji,Indah Santoso,senin ini,,,nambal gigi,Tambal gigi,,,test
+M0594,"permisi, saya Rani Nugroho ga jadi ke klinik sabtu jam 14.30, mohon dibatalkan ya",batal_janji,Rani Nugroho,sabtu,,jam 14.30,,,,,test
+M0595,jam berapa aja yang kosong minggu depan buat tambal gigi anak? makasih,tanya_ketersediaan,,minggu depan,,,tambal gigi anak,Tambal gigi anak,,,test
+M0596,"selamat pagi, min tolong batalkan jadwal dr 5 minggu depan, saya lagi sakit",batal_janji,,minggu depan,,,,,dr 5,D5,test
+M0597,baik makasih ya,lainnya,,,,,,,,,test
+M0598,"hai min, bisa bayar pakai QRIS?",tanya_info,,,,,,,,,test
+M0599,"halo kak, mau buat janji aktivasi behel atas nama maya rahmawati jumat depan ya",buat_janji,maya rahmawati,jumat depan,,,aktivasi behel,Kontrol behel,,,test
+M0600,mau cancel janji pembersihan karang gigi sabtu jam 6 sore,batal_janji,,sabtu,,jam 6 sore,pembersihan karang gigi,Scaling,,,test
